@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Thin launcher for the `yt` CLI package. Run: ./yt-cli <command> [options]
+exec python3 -m yt "$@"
