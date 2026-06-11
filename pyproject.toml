@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt"
+version = "0.1.0"
+description = "CLI for downloading YouTube videos split into per-chapter mp4 files."
+readme = "README.md"
+requires-python = ">=3.9"
+# Runtime deps are external binaries (yt-dlp, ffmpeg), not PyPI packages — see README.
+dependencies = []
+
+[project.scripts]
+yt = "yt.__main__:main"
+
+[tool.setuptools]
+packages = ["yt", "yt.commands"]
